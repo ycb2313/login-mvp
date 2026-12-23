@@ -25,7 +25,7 @@ public class LoginService {
         }
         int count = failures.getOrDefault(username, 0) + 1;
         failures.put(username, count);
-        if (count >= MAX_FAILURES) {
+        if (count > MAX_FAILURES) {
             lockedUntil.put(username, now + LOCK_MILLIS);
         }
         return null;
