@@ -1,0 +1,9 @@
+PASS  TC-01 valid credentials
+PASS  TC-02 wrong password
+PASS  TC-03 empty account
+PASS  TC-04 unknown user
+PASS  TC-05 fifth failure locks
+PASS  TC-06 locked account rejected
+PASS  TC-07 captcha required
+PASS  TC-08 captcha accepted
+RESULT 8/8 passed
