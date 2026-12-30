@@ -14,3 +14,4 @@ git push origin feature/login-auth-LOGIN-12 feature/captcha fix/simulate-ac2-bug
 ```
 
 建议在 GitHub 仓库设置中开启 main 分支保护，禁止直接 push，要求 Pull Request 和至少 1 名 Review。当前仓库已保留完整本地提交历史和分支。
+PR test for LOGIN-12
